@@ -5,6 +5,7 @@ require_once __DIR__ . '/Libro.php';
 require_once __DIR__ . '/Socio.php';
 require_once __DIR__ . '/Revista.php';
 require_once __DIR__ . '/DVD.php';
+require_once __DIR__ . '/EstadoPrestamo.php';
 
 $libroUno = new Libro(
     titulo: "Cien años de soledad",
@@ -136,3 +137,6 @@ $materiales = [$libroCuatro, $revista, $dvd];
 foreach ($materiales as $material) {
     echo $material->descripcion() . " - " . $material->diasPrestamo() . " días" . PHP_EOL;
 }
+
+$estado = EstadoPrestamo::Activo;
+echo $estado->name . PHP_EOL;

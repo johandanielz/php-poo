@@ -140,3 +140,7 @@ foreach ($materiales as $material) {
 
 $estado = EstadoPrestamo::Activo;
 echo $estado->name . PHP_EOL;
+
+foreach (EstadoPrestamo::cases() as $estadoPrestamo) {
+    echo $estadoPrestamo->name . ": " . $estadoPrestamo->etiqueta() . PHP_EOL;
+}
